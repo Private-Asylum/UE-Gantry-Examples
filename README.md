@@ -8,8 +8,8 @@ This is the Blueprint companion to [Railhead, the C++ example](https://github.co
 
 ## Requirements
 
-- Unreal Engine 5.6, 5.7 or 5.8, with [Gantry from Fab][gantry-fab] (or copied into `Plugins/`).
-- The project is set up for 5.6. For 5.7 or 5.8, right-click `GantryExamples.uproject` and choose
+- Unreal Engine 5.6, 5.7, 5.8 or 5.9, with [Gantry from Fab][gantry-fab] (or copied into `Plugins/`).
+- The project is set up for 5.6. For a newer engine, right-click `GantryExamples.uproject` and choose
   Switch Unreal Engine Version (or change `EngineAssociation` in it).
 
 ## Opening it
